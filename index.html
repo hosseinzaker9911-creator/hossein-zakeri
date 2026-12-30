@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="حسین ذاکری — ساخت سایت فروشگاهی، سایت شرکتی، سایت کافه و رستوران و تبلیغات در میناب، هرمزگان. برای سفارش و مشاوره تماس بگیرید: ۰۹۰۲۵۳۹۹۷۹۹" />
+    <link rel="icon" href="data:," />
+    <title>حسین ذاکری | ساخت سایت و تبلیغات</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+    </style>
+    <style>
+      :root {
+        --bg: #f4f7f6;
+        --surface: #ffffff;
+        --ink: #122b2e;
+        --muted: #4c6468;
+        --line: #d9e6e3;
+        --sea: #0b5563;
+        --sea-deep: #073b45;
+        --palm: #1d7a4f;
+        --sand: #e8a13a;
+        --sand-ink: #7a4d08;
+        --call-bg: #1d7a4f;
+        --call-ink: #ffffff;
+        --chip-bg: #e3f0ec;
+        --shadow: 0 10px 30px rgba(7, 59, 69, 0.10);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a1a1d;
+          --surface: #10262a;
+          --ink: #eaf4f2;
+          --muted: #a7c2c0;
+          --line: #1e3d42;
+          --sea: #2ea3b8;
+          --sea-deep: #0d2f36;
+          --palm: #3fbf82;
+          --sand: #f0b45c;
+          --sand-ink: #f5cd8f;
+          --call-bg: #1d8a5a;
+          --chip-bg: #16343a;
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0;
+        font-family: "Vazirmatn", Tahoma, system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.9;
+        font-size: 17px;
+      }
+      .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(560px 300px at 85% -60px, rgba(232,161,58,.35), transparent 65%),
+          linear-gradient(160deg, var(--sea) 0%, var(--sea-deep) 78%);
+        color: #fff;
+        padding: 52px 0 44px;
+        border-bottom: 5px solid var(--sand);
+      }
+      .hero .place {
+        display: inline-block;
+        background: rgba(255,255,255,.14);
+        border: 1px solid rgba(255,255,255,.35);
+        border-radius: 999px;
+        padding: 2px 14px;
+        font-size: 14px;
+        font-weight: 500;
+      }
+      .hero h1 { font-size: clamp(34px, 9vw, 52px); font-weight: 900; line-height: 1.35; margin: 18px 0 6px; }
+      .hero .tagline { font-size: clamp(19px, 5vw, 24px); font-weight: 700; color: #ffd9a0; margin: 0 0 10px; line-height: 1.7; }
+      .hero .lead { margin: 0 0 28px; color: #dceeed; max-width: 34em; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+        min-height: 54px; padding: 10px 26px;
+        border-radius: 14px; font-weight: 800; font-size: 17px;
+        text-decoration: none; font-family: inherit;
+      }
+      .btn svg { flex: none; }
+      .btn-call { background: var(--sand); color: #3d2703; box-shadow: 0 8px 22px rgba(0,0,0,.25); }
+      .btn-ghost { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.55); }
+      .btn:active { transform: translateY(1px); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 40px 0 8px; }
+      h2 { font-size: 26px; font-weight: 900; margin: 0 0 6px; line-height: 1.5; }
+      .section-sub { color: var(--muted); margin: 0 0 22px; }
+
+      .services { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      .service {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 18px; padding: 20px 18px 16px; box-shadow: var(--shadow);
+      }
+      .service .icon {
+        width: 48px; height: 48px; border-radius: 14px;
+        background: var(--chip-bg); color: var(--sea);
+        display: flex; align-items: center; justify-content: center; margin-bottom: 10px;
+      }
+      .service h3 { margin: 0 0 4px; font-size: 19px; font-weight: 800; }
+      .service p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.85; }
+      @media (max-width: 520px) { .services { grid-template-columns: 1fr; } }
+
+      /* ---------- Samples ---------- */
+      .sample {
+        display: flex; align-items: center; gap: 16px;
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 18px; padding: 18px; margin-bottom: 14px;
+        text-decoration: none; color: inherit; box-shadow: var(--shadow);
+        min-height: 44px;
+      }
+      .sample .badge {
+        flex: none; width: 56px; height: 56px; border-radius: 16px;
+        display: flex; align-items: center; justify-content: center; color: #fff;
+      }
+      .badge-shop { background: var(--palm); }
+      .badge-company { background: var(--sea); }
+      .badge-cafe { background: #b06a1e; }
+      .badge-3d { background: #5b4a8a; }
+      .sample h3 { margin: 0; font-size: 19px; font-weight: 800; line-height: 1.6; }
+      .sample p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
+      .sample .go { margin-inline-start: auto; flex: none; color: var(--sea); font-weight: 800; font-size: 15px; white-space: nowrap; }
+
+      /* ---------- Posts ---------- */
+      .post {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 18px; padding: 22px 20px 18px; margin-bottom: 14px;
+        box-shadow: var(--shadow);
+      }
+      .post h3 { margin: 0 0 8px; font-size: 20px; font-weight: 800; line-height: 1.7; color: var(--sea); }
+      .post p { margin: 0 0 10px; }
+      .post p:last-child { margin-bottom: 0; }
+
+      /* ---------- Contact ---------- */
+      .contact {
+        background: linear-gradient(160deg, var(--sea) 0%, var(--sea-deep) 85%);
+        color: #fff; border-radius: 22px; padding: 30px 24px 26px;
+        margin: 36px 0 10px; text-align: center;
+      }
+      .contact h2 { color: #fff; }
+      .contact p { color: #dceeed; margin: 0 0 20px; }
+      .contact .btn-call { width: 100%; max-width: 420px; font-size: 19px; min-height: 62px; }
+      .contact .number {
+        display: block; margin-top: 14px; font-size: 26px; font-weight: 900;
+        letter-spacing: 1px; color: #ffd9a0; text-decoration: none; direction: ltr;
+      }
+      .telegram-note { text-align: center; color: var(--muted); font-size: 15.5px; margin: 18px 0 0; }
+      .telegram-note strong { color: var(--ink); }
+
+      footer {
+        text-align: center; color: var(--muted); font-size: 14.5px;
+        padding: 28px 20px 110px;
+      }
+
+      /* ---------- Sticky call bar (phones) ---------- */
+      .call-bar {
+        position: fixed; inset-inline: 0; bottom: 0; z-index: 20;
+        padding: 10px 16px calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(8px);
+        border-top: 1px solid var(--line);
+      }
+      .call-bar a {
+        display: flex; align-items: center; justify-content: center; gap: 10px;
+        background: var(--call-bg); color: var(--call-ink);
+        font-weight: 800; font-size: 18px; text-decoration: none;
+        border-radius: 14px; min-height: 56px; padding: 8px 16px;
+        box-shadow: 0 8px 22px rgba(0,0,0,.22);
+      }
+      @media (min-width: 761px) {
+        .call-bar { display: none; }
+        footer { padding-bottom: 40px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="hero">
+      <div class="wrap">
+        <span class="place">میناب، هرمزگان</span>
+        <h1>حسین ذاکری</h1>
+        <p class="tagline">ساخت سایت فروشگاهی و شرکتی و تبلیغات</p>
+        <p class="lead">برای مغازه، فروشگاه و شرکت شما سایت می‌سازم؛ ساده، مرتب و آمادهٔ گرفتن مشتری. نمونه‌کارها را همین پایین ببینید و برای سفارش تماس بگیرید.</p>
+        <div class="hero-actions">
+          <a class="btn btn-call" href="tel:+989025399799">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            برای سفارش و مشاوره تماس بگیرید
+          </a>
+          <a class="btn btn-ghost" href="#samples">دیدن نمونه‌کارها</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+
+      <section aria-labelledby="services-title">
+        <h2 id="services-title">چه کارهایی انجام می‌دهم؟</h2>
+        <p class="section-sub">چهار خدمت اصلی، با زبان ساده و بدون پیچیدگی.</p>
+        <div class="services">
+          <div class="service">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+            <h3>سایت فروشگاهی</h3>
+            <p>فروشگاه اینترنتی برای فروش محصول؛ مشتری می‌بیند، انتخاب می‌کند و آنلاین سفارش می‌دهد.</p>
+          </div>
+          <div class="service">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M12 6h.01M8 10h.01M16 10h.01M12 10h.01M8 14h.01M16 14h.01M12 14h.01"/></svg></div>
+            <h3>سایت شرکتی</h3>
+            <p>معرفی مرتب شرکت، خدمات و راه تماس؛ تا مشتری با اعتماد بیشتری سراغ شما بیاید.</p>
+          </div>
+          <div class="service">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><path d="M6 1v3M10 1v3M14 1v3"/></svg></div>
+            <h3>سایت کافه و رستوران</h3>
+            <p>منو، عکس‌ها، نشانی و ساعت کاری کافه یا رستوران شما، همیشه جلوی چشم مشتری.</p>
+          </div>
+          <div class="service">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div>
+            <h3>تبلیغات</h3>
+            <p>معرفی کسب‌وکار شما به مشتری‌های بیشتر، کنار سایتی که برایتان ساخته‌ام.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="samples" aria-labelledby="samples-title">
+        <h2 id="samples-title">نمونه‌کارها</h2>
+        <p class="section-sub">روی هر نمونه بزنید تا خود سایت را ببینید.</p>
+
+        <a class="sample" href="samples/store.html" target="_blank" rel="noopener">
+          <span class="badge badge-shop"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span>
+          <span>
+            <h3>فروشگاه نخلستان جنوب</h3>
+            <p>نمونه سایت فروشگاهی</p>
+          </span>
+          <span class="go">دیدن سایت ←</span>
+        </a>
+
+        <a class="sample" href="samples/company.html" target="_blank" rel="noopener">
+          <span class="badge badge-company"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M12 6h.01M8 10h.01M16 10h.01M12 10h.01"/></svg></span>
+          <span>
+            <h3>پارس تجارت جنوب</h3>
+            <p>نمونه سایت شرکتی</p>
+          </span>
+          <span class="go">دیدن سایت ←</span>
+        </a>
+
+        <a class="sample" href="samples/cafe.html" target="_blank" rel="noopener">
+          <span class="badge badge-cafe"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><path d="M6 1v3M10 1v3M14 1v3"/></svg></span>
+          <span>
+            <h3>کافه نارنج</h3>
+            <p>نمونه سایت کافه و رستوران</p>
+          </span>
+          <span class="go">دیدن سایت ←</span>
+        </a>
+
+        <a class="sample" href="samples/3d.html" target="_blank" rel="noopener">
+          <span class="badge badge-3d"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>
+          <span>
+            <h3>نمونه سایت سه‌بعدی</h3>
+            <p>محصول سه‌بعدی که مشتری با انگشت می‌چرخاند و رنگش را عوض می‌کند</p>
+          </span>
+          <span class="go">دیدن سایت ←</span>
+        </a>
+      </section>
+
+      <section aria-labelledby="posts-title">
+        <h2 id="posts-title">چرا سایت برای کسب‌وکار شما لازم است؟</h2>
+        <p class="section-sub">سه نکتهٔ ساده، همان‌هایی که در کانال تلگرامم هم می‌نویسم.</p>
+
+        <article class="post">
+          <h3>مغازه‌دارها: مشتری اول توی گوشی جست‌وجو می‌کند</h3>
+          <p>مشتری امروز اول توی گوشی جست‌وجو می‌کند، بعد راه می‌افتد. اگر مغازه‌ات سایت ندارد، مشتری قیمت و نشانی و ساعت کارت را پیدا نمی‌کند و می‌رود سراغ مغازهٔ بعدی.</p>
+          <p>یک سایت ساده یعنی نشانی و شمارهٔ تماس، عکس محصول‌ها و ساعت کاری، همیشه جلوی چشم مشتری.</p>
+        </article>
+
+        <article class="post">
+          <h3>فروشگاه اینترنتی یعنی چه؟</h3>
+          <p>فروشگاه اینترنتی یعنی مغازه‌ات حتی وقتی درش بسته است هم سفارش بگیرد. مشتری محصول را می‌بیند، انتخاب می‌کند و آنلاین پرداخت می‌کند؛ تو فقط سفارش را آماده می‌کنی و می‌فرستی.</p>
+          <p>برای شروع لازم نیست صدها محصول داشته باشی؛ با چند محصول پرفروش هم می‌شود شروع کرد.</p>
+        </article>
+
+        <article class="post">
+          <h3>سایت شرکتی اعتماد می‌سازد</h3>
+          <p>وقتی کسی اسم شرکتت را جست‌وجو می‌کند، چه چیزی می‌بیند؟ یک سایت شرکتی مرتب یعنی خدماتت، سابقهٔ کارت و راه تماس با تو، یک‌جا و شفاف جلوی مشتری است؛ همین اعتماد می‌سازد و تماس‌ها را بیشتر می‌کند.</p>
+        </article>
+      </section>
+
+      <div class="contact">
+        <h2>برای سفارش و مشاوره تماس بگیرید</h2>
+        <p>دربارهٔ مغازه، فروشگاه یا شرکتتان صحبت می‌کنیم و ساده‌ترین راه را با هم پیدا می‌کنیم.</p>
+        <a class="btn btn-call" href="tel:+989025399799">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          تماس بگیرید
+        </a>
+        <a class="number" href="tel:+989025399799" aria-label="شماره تماس ۰۹۰۲۵۳۹۹۷۹۹">0902 539 9799</a>
+      </div>
+
+      <p class="telegram-note">کانال تلگرام من: <strong>«ساخت سایت و تبلیغات حسین ذاکری»</strong></p>
+
+    </main>
+
+    <footer>حسین ذاکری — ساخت سایت و تبلیغات | میناب، هرمزگان</footer>
+
+    <div class="call-bar">
+      <a href="tel:+989025399799">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        برای سفارش و مشاوره تماس بگیرید
+      </a>
+    </div>
+
+  </body>
+</html>
